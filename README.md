@@ -1,4 +1,4 @@
-# Hey, I'm Mason 
+# Hi, I'm Mason!
 
 I'm a **Mechanical Engineering & Bioengineering student at Northeastern University** with a minor in AI, interested in biomedical devices, robotics, and just about anything that makes me wonder how it works.
 
